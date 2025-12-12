@@ -36,7 +36,7 @@ def test_login_chrome(driver_chrome):
     time.sleep(2)
     home_page.click_confirm_exit()
 
-    video_page = VideoPage(driver_chrome)
+    # video_page = VideoPage(driver_chrome)
 
 
 
